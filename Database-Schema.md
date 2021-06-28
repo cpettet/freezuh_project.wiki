@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/cpettet/freezuh_project/blob/main/assets/wiki/Freezer%20Project.pdf)
+[Database Schema](https://github.com/cpettet/freezuh_project/blob/main/assets/wiki/Freezer%20Project.pdf)
